@@ -1,8 +1,8 @@
 import type { CartItem } from "./cart-store";
 import { formatPrice } from "./format";
 
-/** Numéro du vendeur au format attendu par wa.me : chiffres uniquement, sans « + » ni espaces. */
-export const WHATSAPP_NUMBER = "225748217070";
+/** Numéro du vendeur au format attendu par wa.me : chiffres uniquement, sans « + » ni espaces (le 0 initial est conservé). */
+export const WHATSAPP_NUMBER = "2250748217070";
 
 export const PHONE_DISPLAY = "+225 07 48 21 70 70";
 
